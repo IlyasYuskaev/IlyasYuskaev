@@ -1,29 +1,37 @@
-<img width="100%" src="./night.png" alt="Ilyas Yuskaev • Software Developer">
+<img width="100%" src="./coast.png" alt="Ilyas Yuskaev • Software Developer">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Mobile-Flutter-bb8be0?style=flat-square&labelColor=30233e" alt="Mobile • Flutter">
-  &nbsp;
-  <img src="https://img.shields.io/badge/Game_Dev-Java-bb8be0?style=flat-square&labelColor=30233e" alt="Game Dev • Java">
-  &nbsp;
-  <img src="https://img.shields.io/badge/Automation-Python-bb8be0?style=flat-square&labelColor=30233e" alt="Automation • Python">
-</p>
+## ⌨️ Редакторы и среды разработки
 
-## ✦ Обо мне
+![VS Code, Visual Studio, Android Studio, IntelliJ IDEA](./editors.svg)
 
-Привет, я **Ильяс**. Разрабатываю мобильные приложения на **Flutter**, пишу игровую логику на **Java** и автоматизирую рутинные задачи на **Python**.
+`VS Code`　`Visual Studio 2019`　`Android Studio`　`IntelliJ IDEA`
 
-Особенно люблю объяснять программирование через игры. Меняешь условие в коде, запускаешь игру и сразу видишь, почему персонаж свернул не туда.
-
-## 🛠️ Технологии
-
-### Языки и фреймворки
+## ⚡ Языки и фреймворки
 
 ![Dart, Java, Python, Flutter](./stack.svg)
 
-`Dart` · `Java` · `Python` · `Flutter`
+`Dart`　`Java`　`Python`　`Flutter`　`Luau`　`PowerShell`
 
-### Инструменты разработки
+## 🎮 Игры, 3D и инструменты
 
-![Android Studio, IntelliJ IDEA, Git, GitHub](./tools.svg)
+![Git, GitHub, Roblox Studio, Blender](./creative.svg)
 
-`Android Studio` · `IntelliJ IDEA` · `Git` · `GitHub`
+`Git`　`GitHub`　`Roblox Studio`　`Blender`
+
+| Направление | Технологии и программы |
+| --- | --- |
+| 📱 Android | Flutter · Android SDK · ADB · Gradle |
+| 🕹️ Игровая разработка | Roblox Studio · Luau · Minecraft · Java |
+| 🧊 3D-моделирование и печать | Blender · КОМПАС-3D · Bambu Studio |
+| 🎙️ Локальный ИИ и речь | Whisper · Gemma · Python |
+| 🧰 Автоматизация | PowerShell · openpyxl · python-docx |
+
+<details>
+<summary>🐈 Что напечатал кот на пирсе?</summary>
+
+```python
+while sun.is_setting():
+    keyboard.sleep_on_it()
+```
+
+</details>
