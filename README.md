@@ -6,6 +6,12 @@
   &nbsp; <img height="25" src="./badges/art.svg" alt="3D • Blender">
 </p>
 
+<p align="center">
+  <a href="https://t.me/mnmmmnmi"><img height="25" src="./badges/telegram.svg" alt="Telegram"></a>
+  &nbsp; <a href="https://github.com/IlyasYuskaev"><img height="25" src="./badges/github.svg" alt="GitHub"></a>
+  &nbsp; <a href="https://vk.com/mnmmmnm"><img height="25" src="./badges/vk.svg" alt="VK"></a>
+</p>
+
 ---
 
 ## ⌨️ Редакторы и среды разработки
