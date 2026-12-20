@@ -1,5 +1,13 @@
 <img width="100%" src="./coast.png" alt="Ilyas Yuskaev • Software Developer">
 
+<p align="center">
+  <img height="25" src="./badges/mobile.svg" alt="Mobile • Flutter">
+  &nbsp; <img height="25" src="./badges/games.svg" alt="Game Dev • Java">
+  &nbsp; <img height="25" src="./badges/art.svg" alt="3D • Blender">
+</p>
+
+---
+
 ## ⌨️ Редакторы и среды разработки
 
 ![VS Code, Visual Studio, Android Studio, IntelliJ IDEA](./editors.svg)
